@@ -1,0 +1,10 @@
+services:
+  backend:
+    image: gilbertantony/example-backend
+    ports:
+      - "8080:8080"
+
+  frontend:
+    image: gilbertantony/example-frontend
+    ports:
+      - "5001:5001"
