@@ -3,8 +3,14 @@ services:
     image: gilbertantony/example-backend
     ports:
       - "8080:8080"
+    environment:
+      - REDIS_HOST=redis
+      - REQUEST_ORIGIN=http://localhost:5001
 
   frontend:
     image: gilbertantony/example-frontend
     ports:
       - "5001:5001"
+
+  redis:
+    image: redis
